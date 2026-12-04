@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL</title>
+    <link rel="stylesheet" href="traval.css">
+    
+</head>
+<body>
+    <header>
+        <div class="navig">
+            <a href="#top" class="logo">MINI WORLD</a>
+            <nav class="travlenav">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#desti">Destinations</a></li>
+                    <li><a href="#flight">Flight booking</a></li>
+                    <li><a href="#contact ">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   
+    <section class="home">
+        <div class="hcontact">
+            <div class="para">
+                <h3>Explore the World Beyond the Map</h3>
+                <p>Discover handpicked destinations, seamless flight bookings, and unforgettable journeys crafted just for you.</p>
+            </div>
+            <div class="button">
+                <a href="#desti">explore more</a>
+                <a href="#flight">book now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="flight" id="flight">
+        <div class="fcontent">
+            Book your flight tickets easily and take off on your next journey hassle-free!
+        </div>
+        <div class="booform">
+            <form>
+                <div>
+                    <label>From:</label>
+                    <input type="text" placeholder="Departure City" required>
+                </div>
+
+                <div>
+                    <label>To:</label>
+                    <input type="text" placeholder="Destination City" required>
+                </div>
+
+                <div>
+                    <label>Date:</label>
+                    <input type="date" required>
+                </div>
+
+                <div>
+                    <label>Passengers:</label>
+                    <input type="number" value="1" min="1" required>
+                </div>
+
+                <div>
+                    <label>Class:</label>
+                    <select>
+                        <option>Economy</option>
+                        <option>Business</option>
+                    </select>
+                </div>
+
+                <button type="submit">Search Flights</button>
+            </form>
+        </div>
+    </section>
+
+   
+    <section class="about" id="about">
+        <div class="acontent">
+            <div class="spara">
+                <h3>About our team</h3>
+                <p>We love travel, and we want to make it easy for you. Our goal is to help you find cheap flights and amazing places to visit without any hassle. We take care of the planning, ticket bookings, and support so you can relax and enjoy your trip. Wherever you want to go, we are here to help you get there!</p>
+            </div>
+            <div class="2img">
+                <img src="back4.jpg" alt="img">
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="desti" id="desti">
+        <div class="dcontent">
+            <div>
+                <h3>DESTINATION OF OUR TEAM</h3>
+                <p>We make finding your next travel spot simple and fun. Here are some of the most popular places you can explore and book with us:<br>Popular Destinations to Explore:</p>
+                <ul>
+                    <li>Coimbatore & Ooty: Enjoy refreshing hill views, lush tea gardens, and pleasant mountain weather.
+                        <img src="back3.jpg" alt="img">
+                    </li>
+                    <li>Taj Mahal (Agra): Visit one of the world's most famous historic landmarks and rich heritage sites.
+                        <img src="back4.jpg" alt="img">
+                    </li>
+                    <li>Dubai (UAE): Experience futuristic skyscrapers, desert safaris, and world-class shopping.
+                        <img src="back3.jpg" alt="img">
+                    </li>
+                    <li>Singapore & Malaysia: Discover modern family attractions, theme parks, and vibrant night markets.
+                        <img src="back4.jpg" alt="img">
+                    </li>
+                    <li>Kerala Backwaters: Relax on peaceful houseboats surrounded by palm trees and calm green waters.
+                        <img src="back3.jpg" alt="img">
+                    </li>
+                    <li>Switzerland & Paris: Enjoy beautiful mountain views, charming villages, and famous landmarks.
+                        <img src="back4.jpg" alt="img">
+                    </li>
+                    <li>Goa Beaches: Experience sunny beaches, thrilling water sports, and vibrant coastal life.
+                        <img src="back3.jpg" alt="img">
+                    </li>                   
+                </ul>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="contact" id="contact">
+        <div class="ccontant">
+            <div class="last">
+                <h2>Get in Touch</h2>
+                <p>Have questions about flight bookings or trip packages? We are here to help!</p>
+                <div class="info-item">
+                    <strong>📞 Phone / WhatsApp:</strong>
+                    <span>+91 98765 43210</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>📧 Email Us:</strong>
+                    <span>support@travelcompany.com</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>📍 Office Address:</strong>
+                    <span>123 Main Street, City Name, Tamil Nadu, India</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>⏰ Working Hours:</strong>
+                    <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" required placeholder="e.g. Subhasri">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email or Phone:</label>
+                        <input type="text" id="email" required placeholder="Your email or phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Needed:</label>
+                        <select id="service">
+                            <option>Flight Booking</option>
+                            <option>Tour Package</option>
+                            <option>General Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="4" placeholder="Tell us about your trip plans..."></textarea>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="worddownlode">
+        <div class="contain">
+            <h2>Do you like this awesome travel website theme?</h2>
+            <a href="#" class="btn btn-solid">Download Now</a>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="content">
+            <p>Theme by <a href="https://colorlib.com/" target="_blank" rel="noopener">Colorlib</a> | Powered by <a href="https://wordpress.org/" target="_blank" rel="noopener">WordPress</a></p>
+            <ul class="social-links">
+                <li><a href="https://facebook.com/colorlib" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://twitter.com/colorlib" target="_blank" rel="noopener">Twitter</a></li>
+                <li><a href="https://youtube.com/c/Colorlib" target="_blank" rel="noopener">YouTube</a></li>
+                <li><a href="https://www.instagram.com/colorlib/" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+            <a href="#top" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+    <script src="traval.js"></script>
+</body>
+</html>

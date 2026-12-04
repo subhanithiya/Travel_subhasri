@@ -1,0 +1,400 @@
+/* ==========================================
+   1. GENERAL STYLES & RESET
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+section, selection {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    display: block;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+/* ==========================================
+   2. HEADER & NAVIGATION
+   ========================================== */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navig {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.travlenav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.travlenav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.travlenav a:hover {
+    color: #0066cc;
+    background-color: #e6f2ff;
+}
+
+
+/* ==========================================
+   3. HOME / HERO SECTION
+   ========================================== */
+.home {
+    background:url(back1.jpg) center/cover no-repeat;
+    color: black;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 10px;
+}
+
+.para h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.para p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.button a {
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.button a:first-child {
+    background-color: #ffffff;
+    color: #0066cc;
+}
+
+.button a:last-child {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.button a:hover {
+    opacity: 0.85;
+}
+
+
+/* ==========================================
+   4. ABOUT SECTION
+   ========================================== */
+.about {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.acontent {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.spara {
+    flex: 1;
+    min-width: 280px;
+}
+
+.spara h3 {
+    color: #0066cc;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Matching class .2img from your HTML */
+.acontent \32 img,
+.acontent > div:last-child {
+    flex: 1;
+    min-width: 280px;
+}
+
+
+/* ==========================================
+   5. DESTINATIONS SECTION
+   ========================================== */
+.dcontent h3 {
+    text-align: center;
+    color: #0066cc;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.dcontent ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.dcontent li {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    border-top: 4px solid #0066cc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.dcontent li img {
+    margin-top: 10px;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+/* ==========================================
+   6. FLIGHT BOOKING FORM SECTION
+   ========================================== */
+.flight {
+    background:url(flight.jpg) center/cover no-repeat;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.fcontent {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color:black;
+    margin-bottom: 20px;
+}
+
+.booform form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.booform label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.booform input, 
+.booform select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.booform button {
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booform button:hover {
+    background-color: #004080;
+}
+
+
+/* ==========================================
+   7. CONTACT SECTION
+   ========================================== */
+selection.contact, .contact {
+    background:url(back5.jpg)center/cover no-repeat;
+    border-radius: 10px;
+    color:white;
+    padding: 30px;
+}
+
+.ccontant {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.last, .contact-form {
+    flex: 1;
+    min-width: 280px;
+    
+}
+
+.last h2, .contact-form h2 {
+    color:white;
+    margin-bottom: 15px;
+}
+
+.info-item {
+    margin-bottom: 12px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    width: 100%;
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #004080;
+}
+
+
+/* ==========================================
+   8. DOWNLOAD BANNER & FOOTER
+   ========================================== */
+.worddownlode {
+    background-color: #004080;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 10px;
+    padding: 35px 20px;
+}
+
+.worddownlode h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.btn-solid {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #0066cc;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer .social-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.footer .back-to-top {
+    color: #0066cc;
+    border: 1px solid #0066cc;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   9. MOBILE RESPONSIVENESS
+   ========================================== */
+@media (max-width: 768px) {
+    .navig {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .travlenav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
